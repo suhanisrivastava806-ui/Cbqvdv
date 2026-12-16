@@ -1,0 +1,6 @@
+{
+  "name": "VoltCore",
+  "description": "Phone battery, storage, memory, thermal monitoring, and gaming performance optimizer with one-tap tuning and custom power profiles.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
